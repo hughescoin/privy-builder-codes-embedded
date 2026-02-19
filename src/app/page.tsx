@@ -115,12 +115,12 @@ export default function Home() {
             data: transferData,
           },
         ],
-        // capabilities: {
-        //   dataSuffix: {
-        //     value: DATA_SUFFIX,
-        //     optional: true,
-        //   },
-        // },
+        capabilities: {
+          dataSuffix: {
+            value: DATA_SUFFIX,
+            optional: true,
+          },
+        },
       });
     } catch (err) {
       console.error("Transaction failed:", err);
